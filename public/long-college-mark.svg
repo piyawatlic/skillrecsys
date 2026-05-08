@@ -1,0 +1,10 @@
+<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="240" height="240" rx="120" fill="#173B70"/>
+  <circle cx="120" cy="120" r="102" fill="#F8FAFC" stroke="#B45309" stroke-width="8"/>
+  <circle cx="120" cy="120" r="78" fill="#173B70"/>
+  <path d="M70 143H99V64H119V160H70V143Z" fill="#F8FAFC"/>
+  <path d="M132 64H170V82H152V142H170V160H132V64Z" fill="#F8FAFC"/>
+  <path d="M76 184C89 194 104 199 120 199C136 199 151 194 164 184" stroke="#B45309" stroke-width="8" stroke-linecap="round"/>
+  <text x="120" y="37" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#173B70">LONG COLLEGE</text>
+  <text x="120" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#173B70">SKILL STANDARD</text>
+</svg>
